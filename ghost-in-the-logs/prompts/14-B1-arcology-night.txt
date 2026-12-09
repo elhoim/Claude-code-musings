@@ -1,0 +1,11 @@
+SAVE THE RESULT AS: assets/images/B1-arcology-night.png
+ASPECT RATIO: 16:9 landscape (min 1920x1080)
+REFERENCE IMAGE: none
+
+===== PROMPT (copy everything below this line) =====
+STYLE: late-1990s / early-2000s cyberpunk anime cel animation, hand-inked hard black outlines, flat cel shading with two-tone shadows, painted background art, subtle film grain, slight halation glow on neon lights only, cinematic widescreen. Palette limited to: deep void navy #070B1A, neon magenta #FF2E88, electric cyan #19E3FF, with acid yellow #F5FF3D used only for one tiny anomaly accent. Warning red #FF3B3B used only for the antagonist. No text, no letters, no logos, no watermark, no UI.
+
+Wide background painting with no people and no characters, painted-background look with atmospheric depth, soft edges. MERIDIAN ARCOLOGY at night in heavy rain: a gigantic vertical megacity of stacked terraced districts, layered towers, hovering traffic lanes and huge glowing billboards (abstract shapes and blank glowing panels only). A calm rooftop foreground at the lower left with a low railing and puddles reflecting cyan and magenta neon. One very large blank rectangular holographic panel glowing soft cyan in the upper-middle sky, left empty for a dashboard added later. Clearly separated depth layers: foreground rooftop, mid towers, far glowing skyline. Mostly cool navy and cyan with magenta accents. Moody, quiet, expectant.
+
+===== NEGATIVE PROMPT (if your model has one) =====
+text, letters, captions, watermark, logo, signature, 3D render, photorealistic, glossy plastic skin, western comic style, chibi, extra fingers, deformed hands, blurry, low contrast, muddy colors, multiple views, collage, split panels, character sheet

@@ -1,0 +1,11 @@
+SAVE THE RESULT AS: assets/images/B2-arcology-dawn.png
+ASPECT RATIO: 16:9 landscape (min 1920x1080)
+REFERENCE IMAGE: Attach B1-arcology-night.png and keep the SAME camera and layout.
+
+===== PROMPT (copy everything below this line) =====
+STYLE: late-1990s / early-2000s cyberpunk anime cel animation, hand-inked hard black outlines, flat cel shading with two-tone shadows, painted background art, subtle film grain, slight halation glow on neon lights only, cinematic widescreen. Palette limited to: deep void navy #070B1A, neon magenta #FF2E88, electric cyan #19E3FF, with acid yellow #F5FF3D used only for one tiny anomaly accent. Warning red #FF3B3B used only for the antagonist. No text, no letters, no logos, no watermark, no UI.
+
+Wide background painting with no people and no characters, painted-background look with atmospheric depth, soft edges. The exact same view as the reference (same buildings, same rooftop foreground, same blank holographic panel) but at sunrise after the rain: warm peach and magenta light on the horizon, wet surfaces glittering, softer clouds, neon fading. Hopeful and calm. One tiny acid-yellow flicker on a far tower.
+
+===== NEGATIVE PROMPT (if your model has one) =====
+text, letters, captions, watermark, logo, signature, 3D render, photorealistic, glossy plastic skin, western comic style, chibi, extra fingers, deformed hands, blurry, low contrast, muddy colors, multiple views, collage, split panels, character sheet

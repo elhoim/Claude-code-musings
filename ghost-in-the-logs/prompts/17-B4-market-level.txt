@@ -1,0 +1,11 @@
+SAVE THE RESULT AS: assets/images/B4-market-level.png
+ASPECT RATIO: 16:9 landscape (min 1920x1080)
+REFERENCE IMAGE: none
+
+===== PROMPT (copy everything below this line) =====
+STYLE: late-1990s / early-2000s cyberpunk anime cel animation, hand-inked hard black outlines, flat cel shading with two-tone shadows, painted background art, subtle film grain, slight halation glow on neon lights only, cinematic widescreen. Palette limited to: deep void navy #070B1A, neon magenta #FF2E88, electric cyan #19E3FF, with acid yellow #F5FF3D used only for one tiny anomaly accent. Warning red #FF3B3B used only for the antagonist. No text, no letters, no logos, no watermark, no UI.
+
+Wide background painting with no people and no characters, painted-background look with atmospheric depth, soft edges. A dense neon night bazaar in a multi-level megacity district seen in one-point perspective down a narrow aisle: hundreds of tiny stalls with glowing signs (abstract shapes only), crowds of anonymous silhouetted shoppers in cyan light, hanging cables and lanterns, steam. Each stall has a small glowing terminal. Cyan dominant with magenta lantern accents. The centre aisle is clear and leads to a bright vanishing point.
+
+===== NEGATIVE PROMPT (if your model has one) =====
+text, letters, captions, watermark, logo, signature, 3D render, photorealistic, glossy plastic skin, western comic style, chibi, extra fingers, deformed hands, blurry, low contrast, muddy colors, multiple views, collage, split panels, character sheet

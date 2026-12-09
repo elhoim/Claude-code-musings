@@ -1,0 +1,11 @@
+SAVE THE RESULT AS: assets/images/B7-data-tunnel.png
+ASPECT RATIO: 16:9 landscape (min 1920x1080)
+REFERENCE IMAGE: none
+
+===== PROMPT (copy everything below this line) =====
+STYLE: late-1990s / early-2000s cyberpunk anime cel animation, hand-inked hard black outlines, flat cel shading with two-tone shadows, painted background art, subtle film grain, slight halation glow on neon lights only, cinematic widescreen. Palette limited to: deep void navy #070B1A, neon magenta #FF2E88, electric cyan #19E3FF, with acid yellow #F5FF3D used only for one tiny anomaly accent. Warning red #FF3B3B used only for the antagonist. No text, no letters, no logos, no watermark, no UI.
+
+Wide painting with no people. Looking straight down a tunnel of flowing data: vertical ribbons and floating translucent panels of abstract glyphs rushing past, radial perspective converging on a bright cyan point far below, magenta streaks at the edges, motion lines, a strong sense of falling.
+
+===== NEGATIVE PROMPT (if your model has one) =====
+text, letters, captions, watermark, logo, signature, 3D render, photorealistic, glossy plastic skin, western comic style, chibi, extra fingers, deformed hands, blurry, low contrast, muddy colors, multiple views, collage, split panels, character sheet

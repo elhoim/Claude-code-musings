@@ -1,0 +1,11 @@
+SAVE THE RESULT AS: assets/images/S1-sigma-neutral.png
+ASPECT RATIO: 4:3 landscape
+REFERENCE IMAGE: Attach C2-sigma-reference.png as a character reference and match design exactly.
+
+===== PROMPT (copy everything below this line) =====
+STYLE: late-1990s / early-2000s cyberpunk anime cel animation, hand-inked hard black outlines, flat cel shading with two-tone shadows, painted background art, subtle film grain, slight halation glow on neon lights only, cinematic widescreen. Palette limited to: deep void navy #070B1A, neon magenta #FF2E88, electric cyan #19E3FF, with acid yellow #F5FF3D used only for one tiny anomaly accent. Warning red #FF3B3B used only for the antagonist. No text, no letters, no logos, no watermark, no UI.
+
+Single image, one subject only. Plain flat even light-grey #D9D9D9 background with no shadow, no floor and no gradient. Whole figure fully in frame with generous margin. SIGMA, a floating holographic fox spirit whose body is made entirely of flowing lines of cyan and magenta code (abstract glyph streams, not readable text), semi-transparent, with a bright cyan core in the chest, large expressive ears, narrow amused eyes, a dry wry expression and two bushy tails that trail off into streams of data, with hard ink outlines even on the holographic body. Floating in a gentle curve, tails trailing, looking forward with a wry expression.
+
+===== NEGATIVE PROMPT (if your model has one) =====
+text, letters, captions, watermark, logo, signature, 3D render, photorealistic, glossy plastic skin, western comic style, chibi, extra fingers, deformed hands, blurry, low contrast, muddy colors, multiple views, collage, split panels, character sheet
